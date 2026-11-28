@@ -1,6 +1,6 @@
 # Does Memory Transfer to Ranking?
 
-**An extrinsic evaluation of LLM agent memory systems**
+**An extrinsic evaluation of LLM agent memory systems on conversational search**
 
 [![WSDM 2027](https://img.shields.io/badge/WSDM-2027-1f6feb)](https://wsdm-conference.org/2027/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f)](LICENSE)
@@ -204,7 +204,7 @@ pipeline uses:
 @inproceedings{ng2027memory,
   author    = {Ng, Siu Hin},
   title     = {Does Memory Transfer to Ranking? An Extrinsic Evaluation of {LLM} Agent Memory
-               Systems},
+               Systems on Conversational Search},
   booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and
                Data Mining (WSDM '27)},
   year      = {2027},

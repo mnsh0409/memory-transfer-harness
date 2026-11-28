@@ -18,7 +18,7 @@ keywords:
   - information retrieval
 preferred-citation:
   type: conference-paper
-  title: "Does Memory Transfer to Ranking? An Extrinsic Evaluation of LLM Agent Memory Systems"
+  title: "Does Memory Transfer to Ranking? An Extrinsic Evaluation of LLM Agent Memory Systems on Conversational Search"
   doi: "10.1145/3862322.3863674"
   authors:
     - family-names: Ng
